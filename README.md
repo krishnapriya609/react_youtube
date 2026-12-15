@@ -1,6 +1,6 @@
 Live link : https://react-youtube-vqs2.onrender.com
 
-**# YouTube Clone 🎬
+# YouTube Clone 🎬
 
 A responsive YouTube Clone built using **React.js and Material UI**, inspired by the original YouTube interface. This project allows users to explore videos, search for content, browse different categories, and watch selected videos through an embedded YouTube player.
 
